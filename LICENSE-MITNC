@@ -2,7 +2,7 @@ REPOSITORY-SPECIFIC SCOPE NOTICE
 
 For purposes of the MITNC-1.0 terms below, “Work” means only original material in Boom5426/advisor-ledger that is authored by Bo Li (GitHub: Boom5426) and for which Bo Li holds the relevant copyright and authority to license it (“Bo Li Material”). This license does not apply to material authored or co-authored by other persons or entities unless they have separately authorized MITNC-1.0; upstream or third-party code, text, figures, images, datasets, model weights, papers, trademarks, or other assets; or material governed by another LICENSE, NOTICE, file-level copyright notice, data-use agreement, or third-party terms. Existing licenses and notices remain in force for their respective materials. This notice does not withdraw, supersede, or retroactively alter any license previously granted to existing copies or releases.
 
-For this fork, upstream mirror content, anonymous-source snapshots, community-submitted material, and any material originating from the source Google Doc are excluded. This license is limited to original scripts and documentation authored and owned by Bo Li.
+For this fork, upstream mirror content, anonymous-source snapshots, community-submitted material, and any material originating from the source Google Doc are excluded. This license is limited to original additions authored and owned by Bo Li that are not already subject to another license. The existing scripts/ code released under CC0, all snapshots and deltas of the anonymous source document, mirrored source content, and community-submitted material are expressly excluded.
 
 ---
 
